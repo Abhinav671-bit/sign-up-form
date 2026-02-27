@@ -1,0 +1,41 @@
+@font-face {
+  font-family: 'Norse';
+  src: url('./fonts/Norsebold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+.left-panel{ flex: 0 0 40%; }
+.right-panel{ flex: 0 0 60%; }
+
+.left-panel{
+    background-image:url('bg.png') ;
+    background-size:cover;
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-bottom: 40vh;
+}
+.left-panel .banner{
+    display:flex;
+    flex-direction:row ;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+    background-color: rgba(245, 222, 179, 0.75);
+    min-height: 100px;
+    width: 100%;
+}
+.banner img{
+    height: 120px;
+}
+.banner h1{
+    font-family: 'Norse',serif;
+}
+
